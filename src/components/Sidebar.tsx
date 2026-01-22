@@ -1,5 +1,5 @@
 import { Button } from "./ui/button";
-import { ChevronRight, CircleUserRound, Home, TvMinimalPlay } from "lucide-react";
+import { ChevronRight, Home } from "lucide-react";
 import { SiYoutubeshorts } from "react-icons/si";
 import { Separator } from "@/components/ui/separator";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";

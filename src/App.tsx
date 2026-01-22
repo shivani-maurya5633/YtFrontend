@@ -1,10 +1,14 @@
-import Navbar from "./components/Navbar";
-import Sidebar from "./components/Sidebar";
+import VideoCard from "./components/VideoCard";
+import Layout from "./Layout";
+
 function App() {
   return (
     <>
-      <Navbar />
-      <Sidebar/>
+      <Layout>
+        {Array.from({ length: 6 }).map((_, index) => (
+          <VideoCard key={index} />
+        ))}
+      </Layout>
     </>
   );
 }
